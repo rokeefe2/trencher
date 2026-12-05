@@ -1,0 +1,20 @@
+{"id": "731a037af2e44ccdae6ae36de44f21e7", "t": 1795845818.169021, "pick_id": 286, "kind": "ladder", "level": 0, "price": 0.0009402, "peak_price": 0.0009402}
+{"id": "64a5fa2242e1416abed10a8bf2c1203b", "t": 1795845818.169021, "pick_id": 287, "kind": "ladder", "level": 0, "price": 0.0009402, "peak_price": 0.0009402}
+{"id": "120b1fab970744098a7f4d539fdf754f", "t": 1795850828.2861743, "pick_id": 288, "kind": "close", "reason": "trailing stop", "price": 0.0001953, "peak_price": 0.0002802}
+{"id": "cc4a6aacf2ee4f5b81a18e0dd91934cb", "t": 1795878174.9154434, "pick_id": 286, "kind": "ladder", "level": 1, "price": 0.001246, "peak_price": 0.001246}
+{"id": "797e6a42b38f4a7a8da97e9c6f0ad843", "t": 1795889670.1766257, "pick_id": 286, "kind": "ladder", "level": 2, "price": 0.001981, "peak_price": 0.001981}
+{"id": "367461a1110c4c88b89cd67ed22bd7a6", "t": 1795906413.8863816, "pick_id": 291, "kind": "close", "reason": "stop loss", "price": 0.0001189, "peak_price": 0.0002164}
+{"id": "970118db88c545d591d12b5ca5c976f4", "t": 1795906998.8992472, "pick_id": 289, "kind": "ladder", "level": 0, "price": 0.000291, "peak_price": 0.000291}
+{"id": "06d433e36c014227883222333ddd09b1", "t": 1795906998.8992472, "pick_id": 290, "kind": "ladder", "level": 0, "price": 0.000291, "peak_price": 0.000291}
+{"id": "bf3ffd3a02d843169711b80e465704d2", "t": 1795909573.9574077, "pick_id": 289, "kind": "close", "reason": "trailing stop", "price": 0.0002406, "peak_price": 0.0003583}
+{"id": "aa44d4c53f724890bb7a143e089a4005", "t": 1795918319.1572065, "pick_id": 286, "kind": "close", "reason": "trailing stop", "price": 0.001623, "peak_price": 0.002373}
+{"id": "61ea429605a94edd9c7f5ffe9afed19b", "t": 1795954662.8329043, "pick_id": 290, "kind": "close", "reason": "trailing stop", "price": 0.0003837, "peak_price": 0.0007802}
+{"id": "b03bb0d479714a9baaad33265b399c0b", "t": 1795967488.1935868, "pick_id": 287, "kind": "close", "reason": "trailing stop", "price": 0.0004775, "peak_price": 0.002373}
+{"id": "46e55f82b0554ba399e18d946b5822a7", "t": 1796042410.9085968, "pick_id": 292, "kind": "ladder", "level": 0, "price": 0.0001738, "peak_price": 0.0001738}
+{"id": "a8df35d512ec41cbaab41dbab40063d0", "t": 1796042410.9085968, "pick_id": 293, "kind": "ladder", "level": 0, "price": 0.0001738, "peak_price": 0.0001738}
+{"id": "b0a952ba1d7d4a448a61b31ab535508d", "t": 1796042410.9085968, "pick_id": 294, "kind": "ladder", "level": 0, "price": 0.0001738, "peak_price": 0.0001738}
+{"id": "552c4cecd2eb411ca4e7f7933d641d56", "t": 1796047211.0193603, "pick_id": 292, "kind": "ladder", "level": 1, "price": 0.0002364, "peak_price": 0.0002364}
+{"id": "95bea2e75f32400dae31c03fd7a9bfd1", "t": 1796047211.0193603, "pick_id": 294, "kind": "ladder", "level": 1, "price": 0.0002364, "peak_price": 0.0002364}
+{"id": "c6b29b178f5d484abec13156e7437a56", "t": 1796049351.0678296, "pick_id": 292, "kind": "close", "reason": "trailing stop", "price": 0.0001651, "peak_price": 0.0002364}
+{"id": "9222bbc3a5994964ab9322153ce25db2", "t": 1796049351.0678296, "pick_id": 294, "kind": "close", "reason": "trailing stop", "price": 0.0001651, "peak_price": 0.0002364}
+{"id": "ed38e2b97e6d4077b4b6156baaae08fe", "t": 1796052758.5137568, "pick_id": 293, "kind": "close", "reason": "trailing stop", "price": 0.0001154, "peak_price": 0.0002364}
