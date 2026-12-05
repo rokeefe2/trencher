@@ -20,3 +20,4 @@
 {"id": "ed38e2b97e6d4077b4b6156baaae08fe", "t": 1796052758.5137568, "pick_id": 293, "kind": "close", "reason": "trailing stop", "price": 0.0001154, "peak_price": 0.0002364}
 {"id": "97205e873fb5434c97bf396e64be14f2", "t": 1796451473.1526854, "pick_id": 295, "kind": "close", "reason": "stop loss", "price": 0.0004117, "peak_price": 0.0007629}
 {"id": "010d84cda99a46a6a22f2670c26fde7f", "t": 1796451473.1526854, "pick_id": 296, "kind": "close", "reason": "stop loss", "price": 0.0004117, "peak_price": 0.0007629}
+{"id": "51b8410bc8ec4728835e46087f17aafe", "t": 1796455783.2501302, "pick_id": 297, "kind": "close", "reason": "stop loss", "price": 0.0001831, "peak_price": 0.000346}
