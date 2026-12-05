@@ -1,0 +1,494 @@
+{
+ "generated_at": 1796444603.29191,
+ "tracked": 1211,
+ "with_24h_outcome": 1163,
+ "safety_rules": [
+  {
+   "rule": "too few holders",
+   "n": 396,
+   "median_24h": 0.01,
+   "rug_pct": 56,
+   "doubled_pct": 3,
+   "up50_pct": 3
+  },
+  {
+   "rule": "has paid DexScreener boosts",
+   "n": 157,
+   "median_24h": 0.08,
+   "rug_pct": 56,
+   "doubled_pct": 8,
+   "up50_pct": 18
+  },
+  {
+   "rule": "only X% of liquidity locked/burned",
+   "n": 156,
+   "median_24h": 0.0,
+   "rug_pct": 79,
+   "doubled_pct": 12,
+   "up50_pct": 15
+  },
+  {
+   "rule": "many linked wallets",
+   "n": 151,
+   "median_24h": 0.19,
+   "rug_pct": 59,
+   "doubled_pct": 8,
+   "up50_pct": 16
+  },
+  {
+   "rule": "owner can pause or blacklist sellers",
+   "n": 133,
+   "median_24h": 0.0,
+   "rug_pct": 94,
+   "doubled_pct": 3,
+   "up50_pct": 3
+  },
+  {
+   "rule": "owner can mint new coins",
+   "n": 123,
+   "median_24h": 0.0,
+   "rug_pct": 97,
+   "doubled_pct": 3,
+   "up50_pct": 3
+  },
+  {
+   "rule": "top 10 wallets hold X%",
+   "n": 118,
+   "median_24h": 0.31,
+   "rug_pct": 64,
+   "doubled_pct": 14,
+   "up50_pct": 17
+  },
+  {
+   "rule": "Large Amount of LP Unlocked",
+   "n": 99,
+   "median_24h": 0.0,
+   "rug_pct": 84,
+   "doubled_pct": 15,
+   "up50_pct": 19
+  },
+  {
+   "rule": "creator/owner holds X%",
+   "n": 52,
+   "median_24h": 0.0,
+   "rug_pct": 79,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "Low Liquidity",
+   "n": 39,
+   "median_24h": 0.0,
+   "rug_pct": 67,
+   "doubled_pct": 5,
+   "up50_pct": 5
+  },
+  {
+   "rule": "Single holder ownership",
+   "n": 34,
+   "median_24h": 0.0,
+   "rug_pct": 74,
+   "doubled_pct": 9,
+   "up50_pct": 9
+  },
+  {
+   "rule": "rugcheck unavailable",
+   "n": 25,
+   "median_24h": 0.01,
+   "rug_pct": 80,
+   "doubled_pct": 16,
+   "up50_pct": 16
+  },
+  {
+   "rule": "Top 10 holders high ownership",
+   "n": 24,
+   "median_24h": 0.0,
+   "rug_pct": 67,
+   "doubled_pct": 8,
+   "up50_pct": 8
+  },
+  {
+   "rule": "High ownership",
+   "n": 20,
+   "median_24h": 0.0,
+   "rug_pct": 70,
+   "doubled_pct": 10,
+   "up50_pct": 10
+  },
+  {
+   "rule": "creator holds X%",
+   "n": 20,
+   "median_24h": 0.0,
+   "rug_pct": 85,
+   "doubled_pct": 15,
+   "up50_pct": 20
+  },
+  {
+   "rule": "contract not verified",
+   "n": 14,
+   "median_24h": 0.0,
+   "rug_pct": 71,
+   "doubled_pct": 21,
+   "up50_pct": 29
+  },
+  {
+   "rule": "Creator history of rugged tokens",
+   "n": 10,
+   "median_24h": 0.05,
+   "rug_pct": 80,
+   "doubled_pct": 10,
+   "up50_pct": 10
+  },
+  {
+   "rule": "Mint Authority still enabled",
+   "n": 9,
+   "median_24h": 0.97,
+   "rug_pct": 11,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "creator can still mint new coins",
+   "n": 8,
+   "median_24h": 0.97,
+   "rug_pct": 12,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "Freeze Authority still enabled",
+   "n": 5,
+   "median_24h": 0.97,
+   "rug_pct": 0,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "creator can freeze wallets",
+   "n": 4,
+   "median_24h": 0.97,
+   "rug_pct": 0,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "Permanent Control Enabled",
+   "n": 4,
+   "median_24h": 0.97,
+   "rug_pct": 0,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "Missing metadata",
+   "n": 2,
+   "median_24h": 0.03,
+   "rug_pct": 100,
+   "doubled_pct": 0,
+   "up50_pct": 0
+  },
+  {
+   "rule": "honeypot (can't sell)",
+   "n": 1,
+   "median_24h": 4.87,
+   "rug_pct": 0,
+   "doubled_pct": 100,
+   "up50_pct": 100
+  }
+ ],
+ "by_stage": {
+  "reject": {
+   "n": 825,
+   "median_24h": 0.05,
+   "rug_pct": 60,
+   "doubled_pct": 6,
+   "up50_pct": 10
+  },
+  "low_score": {
+   "n": 73,
+   "median_24h": 0.0,
+   "rug_pct": 58,
+   "doubled_pct": 0,
+   "up50_pct": 12
+  },
+  "scored": {
+   "n": 27,
+   "median_24h": 0.08,
+   "rug_pct": 56,
+   "doubled_pct": 11,
+   "up50_pct": 15
+  },
+  "pass": {
+   "n": 202,
+   "median_24h": 0.16,
+   "rug_pct": 55,
+   "doubled_pct": 15,
+   "up50_pct": 20
+  },
+  "pick": {
+   "n": 36,
+   "median_24h": 0.01,
+   "rug_pct": 69,
+   "doubled_pct": 14,
+   "up50_pct": 17
+  }
+ },
+ "score_buckets": {
+  "<50": {
+   "n": 40,
+   "median_24h": 0.91,
+   "rug_pct": 48,
+   "doubled_pct": 2,
+   "up50_pct": 20
+  },
+  "50-59": {
+   "n": 42,
+   "median_24h": 0.0,
+   "rug_pct": 55,
+   "doubled_pct": 0,
+   "up50_pct": 5
+  },
+  "60-69": {
+   "n": 52,
+   "median_24h": 0.17,
+   "rug_pct": 54,
+   "doubled_pct": 10,
+   "up50_pct": 15
+  },
+  "70-79": {
+   "n": 147,
+   "median_24h": 0.11,
+   "rug_pct": 59,
+   "doubled_pct": 12,
+   "up50_pct": 19
+  },
+  "80+": {
+   "n": 161,
+   "median_24h": 0.05,
+   "rug_pct": 64,
+   "doubled_pct": 13,
+   "up50_pct": 19
+  }
+ },
+ "score_components": {
+  "momentum": {
+   "high": {
+    "n": 186,
+    "median_24h": 0.02,
+    "rug_pct": 69,
+    "doubled_pct": 13,
+    "up50_pct": 20
+   },
+   "low": {
+    "n": 256,
+    "median_24h": 0.18,
+    "rug_pct": 51,
+    "doubled_pct": 8,
+    "up50_pct": 15
+   },
+   "split_at": 15,
+   "split": "above 15 vs 15 or less",
+   "at_max_pct": 9
+  },
+  "holders": {
+   "high": {
+    "n": 207,
+    "median_24h": 0.01,
+    "rug_pct": 77,
+    "doubled_pct": 8,
+    "up50_pct": 17
+   },
+   "low": {
+    "n": 235,
+    "median_24h": 0.28,
+    "rug_pct": 43,
+    "doubled_pct": 12,
+    "up50_pct": 17
+   },
+   "split_at": 16,
+   "split": "above 16 vs 16 or less",
+   "at_max_pct": 44
+  },
+  "liquidity": {
+   "high": {
+    "n": 240,
+    "median_24h": 0.22,
+    "rug_pct": 49,
+    "doubled_pct": 12,
+    "up50_pct": 18
+   },
+   "low": {
+    "n": 202,
+    "median_24h": 0.0,
+    "rug_pct": 71,
+    "doubled_pct": 7,
+    "up50_pct": 17
+   },
+   "split_at": 15,
+   "split": "full marks (15) vs less",
+   "at_max_pct": 53
+  },
+  "buyer_breadth": {
+   "high": {
+    "n": 381,
+    "median_24h": 0.08,
+    "rug_pct": 61,
+    "doubled_pct": 11,
+    "up50_pct": 19
+   },
+   "low": {
+    "n": 61,
+    "median_24h": 0.38,
+    "rug_pct": 46,
+    "doubled_pct": 3,
+    "up50_pct": 8
+   },
+   "split_at": 15,
+   "split": "full marks (15) vs less",
+   "at_max_pct": 86
+  },
+  "social": {
+   "high": {
+    "n": 48,
+    "median_24h": 0.02,
+    "rug_pct": 54,
+    "doubled_pct": 12,
+    "up50_pct": 23
+   },
+   "low": {
+    "n": 394,
+    "median_24h": 0.09,
+    "rug_pct": 59,
+    "doubled_pct": 10,
+    "up50_pct": 17
+   },
+   "split_at": 11,
+   "split": "above 11 vs 11 or less",
+   "at_max_pct": 11
+  },
+  "survival": {
+   "high": {
+    "n": 248,
+    "median_24h": 0.11,
+    "rug_pct": 55,
+    "doubled_pct": 8,
+    "up50_pct": 14
+   },
+   "low": {
+    "n": 194,
+    "median_24h": 0.04,
+    "rug_pct": 63,
+    "doubled_pct": 13,
+    "up50_pct": 22
+   },
+   "split_at": 10,
+   "split": "full marks (10) vs less",
+   "at_max_pct": 56
+  }
+ },
+ "entry_signals": [
+  {
+   "signal": "5-min spike over 20%",
+   "yes": {
+    "n": 15,
+    "median_24h": 0.01,
+    "rug_pct": 80,
+    "doubled_pct": 7,
+    "up50_pct": 13,
+    "n_1h": 15,
+    "down40_1h_pct": 60,
+    "up50_1h_pct": 13
+   },
+   "no": {
+    "n": 342,
+    "median_24h": 0.09,
+    "rug_pct": 60,
+    "doubled_pct": 13,
+    "up50_pct": 19,
+    "n_1h": 352,
+    "down40_1h_pct": 47,
+    "up50_1h_pct": 11
+   }
+  }
+ ],
+ "exits": {
+  "n": 140,
+  "actual_avg_x": 0.963,
+  "hold_24h_avg_x": 0.761,
+  "hold_72h_avg_x": 0.543
+ },
+ "go_live": [
+  {
+   "check": "At least 30 closed paper picks",
+   "ok": true,
+   "value": 140
+  },
+  {
+   "check": "Total paper P&L positive (after fees and slippage)",
+   "ok": false,
+   "value": -260.11
+  },
+  {
+   "check": "Win rate at least 35%",
+   "ok": true,
+   "value": "47%"
+  },
+  {
+   "check": "Profitable in 2 of the last 3 weeks",
+   "ok": false,
+   "value": "-102 / -20 / +31"
+  },
+  {
+   "check": "Claude's picks beat its passes (median 24h)",
+   "ok": false,
+   "value": "0.01 vs 0.16"
+  }
+ ],
+ "control": {
+  "since": 1791827345.3425252,
+  "claude": {
+   "picks": 80,
+   "open": 1,
+   "closed": 79,
+   "pnl": -138.73,
+   "avg_x": 0.965,
+   "win_pct": 48,
+   "reached_first_sale_pct": 46,
+   "stop_loss_pct": 44
+  },
+  "random": {
+   "picks": 80,
+   "open": 1,
+   "closed": 79,
+   "pnl": -377.39,
+   "avg_x": 0.904,
+   "win_pct": 42,
+   "reached_first_sale_pct": 42,
+   "stop_loss_pct": 48
+  }
+ },
+ "alt_exits": {
+  "since": 1791904814.1554394,
+  "claude": {
+   "picks": 76,
+   "open": 1,
+   "closed": 75,
+   "pnl": -143.92,
+   "avg_x": 0.962,
+   "win_pct": 47,
+   "reached_first_sale_pct": 44,
+   "stop_loss_pct": 45
+  },
+  "alt": {
+   "picks": 76,
+   "open": 1,
+   "closed": 75,
+   "pnl": -275.82,
+   "avg_x": 0.926,
+   "win_pct": 47,
+   "reached_first_sale_pct": 44,
+   "stop_loss_pct": 45
+  },
+  "name": "sell 80% at 1.5x, ride 20% with a 50% trailing stop (never below break-even), cash out at 10x"
+ }
+}

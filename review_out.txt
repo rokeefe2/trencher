@@ -1,0 +1,9 @@
+I'm picking one of the three and passing on the other two. The scanner's record is weak (47% win rate, -$260 on $7,000 staked), so I'm holding to a high bar.
+
+- **p=nis (PICK):** It has a steady climb, with 1h at +8.7% and +10% to +12% over 15 and 30 minutes. It has 11.5k holders, top-10 at 16%, LP 100% locked and liquidity at 8.7% of its $757k market cap. Buy ratio is 0.58. The linked tweet is from a high-attention account. The 6h figure of +3,050% mostly reflects the launch, not a late spike. The risks are 36 linked wallets and a -5.9% move in the last 5 minutes.
+- **bro (PASS):** Buy ratio is 0.54, below the 0.55 bar, and turnover of 8.85x in 1h points to churn. It has 35 linked wallets, no website and a thin social link from a random account. The chart is a +43% 1h leg after a +766% run, and the coin is only 2 hours old.
+- **QAURA (PASS):** It is up 512% in the last hour, which is the late-entry pattern to avoid. It has since flattened to slightly negative over 15 and 30 minutes. Liquidity is only 4.6% of mcap at $2.1M, below the 8% floor.
+
+```json
+{"verdicts": [{"token": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump", "verdict": "PICK", "reason": "p=nis is climbing steadily (+9% 1h, +10% over 30m) on broad buying: 11.5k holders, top10 16%, LP 100% locked, buy ratio 0.58, liquidity 8.7% of a $757k mcap, plus a high-attention tweet from a big account. Main risk: 36 linked wallets and a -5.9% 5m dip, so it could be a coordinated pump that fades."}, {"token": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz", "verdict": "PASS", "reason": "Buy ratio 0.54 is below the bar, turnover of 8.85x signals churn, 35 linked wallets, no website, and it is only 2h old after a +766% run."}, {"token": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump", "verdict": "PASS", "reason": "Up 512% in the last hour makes this a late entry, momentum has stalled (negative over 15m and 30m), and liquidity is only 4.6% of its $2.1M mcap."}]}
+```
