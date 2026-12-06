@@ -1,0 +1,13 @@
+I'm passing on all three candidates. The scanner's picks so far are net negative (about -$284 on $7,050 staked, 47% win rate), so a weak setup isn't worth a slot.
+
+- **PMC:** It's down 54% over 6h and 4% over 1h, and the buy ratio is only 0.51. That's a coin already falling, and the +54% over 24h looks like it's been given back. The thin social presence doesn't offset that.
+- **クマ (The Odyssean Bear):** It's up 473% in 6h and 60% in 1h, which is the late-vertical profile to avoid. It's only 2h old, has no socials or website, and turnover is 16x liquidity. It's already rolling over (-14% over 30m, -9% over 5m), so this looks like a chase.
+- **qrBTC:** Every window from 5m to 6h is negative, and 1h is -21%. The buy ratio is 0.41, so sellers dominate, and turnover is low at 0.43. Liquidity is only 8% of mcap. The 644% 24h pump has been fading since.
+
+```json
+{"verdicts": [
+{"token": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump", "verdict": "PASS", "reason": "Down 54% over 6h and 4% over 1h, with a buy ratio of only 0.51. The momentum has already faded."},
+{"token": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump", "verdict": "PASS", "reason": "Up 473% in 6h on a 2h-old coin with no socials, 16x turnover and a roll-over under way (-14% over 30m). This is a late vertical chase."},
+{"token": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump", "verdict": "PASS", "reason": "Negative in every window up to 6h (1h -21%), with a buy ratio of 0.41 and thin liquidity at 8% of mcap. The pump is fading and sellers are in control."}
+]}
+```

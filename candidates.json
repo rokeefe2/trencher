@@ -1,0 +1,152 @@
+{
+ "slots_left_today": 5,
+ "candidates": [
+  {
+   "chain": "solana",
+   "token": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+   "symbol": "PMC",
+   "name": "PumpCoin",
+   "score": 73.4,
+   "score_parts": {
+    "momentum": 10,
+    "holders": 16,
+    "liquidity": 10,
+    "buyer_breadth": 15,
+    "social": 11,
+    "survival": 10
+   },
+   "age_h": 6.8,
+   "liquidity_usd": 48416,
+   "mcap_usd": 513165,
+   "price_usd": 0.0005134,
+   "safety": {
+    "top10_pct": 17.4,
+    "creator_pct": 0.0,
+    "insider_pct": 0,
+    "linked_wallets": 0,
+    "lp_locked_pct": 100.0,
+    "holders": 6483,
+    "rugcheck_score": 1
+   },
+   "metrics": {
+    "turnover_1h": 1.24,
+    "buy_ratio_1h": 0.51,
+    "price_change": {
+     "m5": 4.246,
+     "m15": 0.758,
+     "m30": -3.699,
+     "h1": -3.993,
+     "h6": -53.989,
+     "h24": 54.246
+    },
+    "buyers_6h": 6490,
+    "liq_to_mcap": 0.094
+   },
+   "socials": {
+    "twitter": "https://x.com/thepmccoin"
+   },
+   "websites": [
+    "https://pmccoin.space"
+   ],
+   "dexscreener": "https://dexscreener.com/solana/8s87fdn8epkapszumgv4ptbflzetnszk4vcgygvr3mcv",
+   "paid_boosts": 0
+  },
+  {
+   "chain": "solana",
+   "token": "21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump",
+   "symbol": "\u30af\u30de",
+   "name": "The Odyssean Bear",
+   "score": 73.1,
+   "score_parts": {
+    "momentum": 22,
+    "holders": 12,
+    "liquidity": 15,
+    "buyer_breadth": 15,
+    "social": 0,
+    "survival": 6
+   },
+   "age_h": 2.0,
+   "liquidity_usd": 25204,
+   "mcap_usd": 134330,
+   "price_usd": 0.0001385,
+   "safety": {
+    "top10_pct": 23.0,
+    "creator_pct": 0.0,
+    "insider_pct": 0,
+    "linked_wallets": 0,
+    "lp_locked_pct": 100.0,
+    "holders": 3224,
+    "rugcheck_score": 1
+   },
+   "metrics": {
+    "turnover_1h": 16.28,
+    "buy_ratio_1h": 0.57,
+    "price_change": {
+     "m5": -9.393,
+     "m15": -1.7,
+     "m30": -14.057,
+     "h1": 59.619,
+     "h6": 472.92,
+     "h24": 472.92
+    },
+    "buyers_6h": 3400,
+    "liq_to_mcap": 0.188
+   },
+   "socials": {},
+   "websites": [],
+   "dexscreener": "https://dexscreener.com/solana/ba6ka61xav8vhtgmluwv7mvvhcftjlgujvpcpjx7ratu",
+   "paid_boosts": 0
+  },
+  {
+   "chain": "solana",
+   "token": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+   "symbol": "qrBTC",
+   "name": "Quantum Resistant Bitcoin",
+   "score": 62.8,
+   "score_parts": {
+    "momentum": 4,
+    "holders": 12,
+    "liquidity": 5,
+    "buyer_breadth": 15,
+    "social": 15,
+    "survival": 10
+   },
+   "age_h": 7.7,
+   "liquidity_usd": 56853,
+   "mcap_usd": 713200,
+   "price_usd": 0.0007006,
+   "safety": {
+    "top10_pct": 22.3,
+    "creator_pct": 0.0,
+    "insider_pct": 0,
+    "linked_wallets": 0,
+    "lp_locked_pct": 100.0,
+    "holders": 7156,
+    "rugcheck_score": 1
+   },
+   "metrics": {
+    "turnover_1h": 0.43,
+    "buy_ratio_1h": 0.41,
+    "price_change": {
+     "m5": -0.392,
+     "m15": -8.839,
+     "m30": -7.228,
+     "h1": -21.327,
+     "h6": -14.127,
+     "h24": 643.975
+    },
+    "buyers_6h": 3126,
+    "liq_to_mcap": 0.08
+   },
+   "socials": {
+    "twitter": "https://x.com/qrBTCX",
+    "telegram": "https://t.me/qrBTC_channel"
+   },
+   "websites": [
+    "https://qrbtc.online"
+   ],
+   "dexscreener": "https://dexscreener.com/solana/5fqamnmbcivlqyc6aqbfap6rsyxefhe62uhtsxvkczxy",
+   "paid_boosts": 0
+  }
+ ]
+}
