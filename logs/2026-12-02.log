@@ -1,0 +1,7 @@
+01:14:17 solana: 25 pools in window, 24 not seen in 24h
+01:16:54 base: 4 pools in window, 4 not seen in 24h
+01:17:04 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x2ef3871222d5263907aab4789d24bea05523222b&chainID=8453: HTTP Error 404: Not Found
+01:17:14 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x30a58C2E66D4809997aFf167E09281C580c7ecaB&chainID=8453: HTTP Error 404: Not Found
+01:17:25 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x522c8c188EcC3304EB01C8154542699a90464B9F&chainID=8453: HTTP Error 404: Not Found
+01:17:36 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xa40e3De86EF8Df164878181cAd02316677B997c7&chainID=8453: HTTP Error 404: Not Found
+01:17:37 scan done: 2 scored >= 60, 5 pick slots left, sending 2 to review

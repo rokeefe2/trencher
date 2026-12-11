@@ -1,0 +1,89 @@
+# Trencher weekly review, 2026-12-07
+
+## 1. Headline
+Closed paper P&L is **-$334.14 over 143 closed picks** with a **46% win rate**. Two picks are open: SATINU is +$97.77 and SHRINCS is -$0.75, so total including open positions is -$237.11 on $7,250 staked. Last three weeks were -102 / -20 / -43. We are **not yet closer to real money**. Claude beats random, but the system is still net negative and relies on a few outliers.
+
+## 2. Picks since last review (11-30 onward)
+| Symbol | Chain | Score | 1h× | 6h× | 24h× | 72h× | P&L | Exit |
+|---|---|---|---|---|---|---|---|---|
+| DUCK | sol | 90.9 | 0.44 | 0.44 | 0.48 | 0.34 | +30.68 | trailing stop |
+| P=NIS | sol | 84.7 | 1.36 | 1.36 | 0.36 | – | -23.82 | stop loss |
+| NYSE | sol | 91.2 | 0.88 | 0.01 | 0.01 | – | -24.70 | stop loss |
+| WBTC | sol | 78.4 | 0.005 | 0.005 | – | – | -25.51 | stop loss |
+| SATINU | sol | 87.5 | 6.63 | 6.63 | – | – | +97.77 | open |
+| SHRINCS | sol | 80.0 | – | – | – | – | -0.75 | open |
+
+Across all 143 closed picks, the exit mix is stop-loss about 45% (roughly -$22 each, with gap-down rugs near -$48), trailing stop for most wins, and a few "no move in 12h" closes near break-even. 1h/6h/24h/72h checkpoints for many trailing-stop wins read about 0.003–0.01×. That is the feed-reliability quirk already noted: those are post-exit prices.
+
+## 3. Rule report card
+Every rule with n ≥ 20 has blocked coins that mostly rugged and rarely doubled, so none look too tight.
+
+| Rule | n | Rug % | Doubled % | Verdict |
+|---|---|---|---|---|
+| too few holders | 364 | 58 | 3 | protects |
+| LP locked/burned | 164 | 80 | 13 | protects |
+| paid boosts | 157 | 56 | 8 | protects (lowest rug rate of the large rules) |
+| linked wallets | 144 | 57 | 8 | protects |
+| owner can pause/blacklist | 136 | 94 | 3 | strongly protects |
+| owner can mint | 126 | 96 | 3 | strongly protects |
+| top 10 hold X% | 121 | 66 | 15 | protects, mild winner leakage |
+| LP unlocked | 109 | 85 | 16 | protects |
+| creator/owner holds X% | 63 | 79 | 0 | protects |
+| Low Liquidity | 36 | 67 | 6 | protects |
+| Single holder ownership | 29 | 72 | 10 | protects |
+| creator holds X% | 25 | 84 | 16 | protects |
+| Top 10 holders high ownership | 20 | 70 | 10 | protects (n = 20) |
+
+- **Too small to judge (n < 20):** High ownership (19), rugcheck unavailable (16, 25% doubled), contract not verified (14), creator history of rugs (12), Mint Authority (9, rug 11%), creator can mint (8), freeze authority (4), permanent control (4), missing metadata (2), honeypot (1).
+- **Mint, freeze and control rules:** these look "too tight" (about 0–12% rug), but n is under 10 each. Don't loosen them.
+- **Too loose:** nothing is conclusive. Safety-passing picks still rug at 67%, which points to missing filters rather than loose existing ones.
+
+## 4. Scoring
+- **Score buckets:** they are flat, not monotonic. Rug rate is 61% for 70–79 and 63% for 80+, and doubled is 11% vs 12%. Above about 70, score doesn't separate coins.
+- **Components:**
+  - **Holders is still inverted.** High rugs 77% vs 44% for low, and it is already at its weight floor of 0.5.
+  - **Momentum is inverted for rugs.** High rugs 68% vs 52%, though it doubles slightly more (12% vs 8%).
+  - **Liquidity works.** Full marks rug 48% vs 71%, with a median 24h of 0.23 vs 0.00. This is the clearest useful component.
+  - **Survival is a mild positive.** Rug 56% vs 64% for low, but doubled 7% vs 13%, so it is mixed.
+  - **Buyer_breadth is useless as scored.** 86% of coins are at max. This is a threshold problem for the owner.
+  - **Social shows no clear signal.** High social is n=48, which is thin, and rug is 56% vs 60%.
+- **Claude PICK vs PASS:** picks have median 24h 0.01 vs 0.14 for passes, and rug 67% vs 57%. This fails the go-live check. Stage 3 isn't selecting better coins by this measure.
+- **Claude vs chance (n = 82 vs 83 closed, so ≥ 20 on each side):**
+
+| | Claude | Random |
+|---|---|---|
+| P&L | -$212.75 | -$438.90 |
+| Avg × | 0.948 | 0.894 |
+| Win % | 46 | 41 |
+| Reached first sale % | 44 | 41 |
+| Stop-loss % | 46 | 49 |
+
+  Claude beats random by about $226 and has a modestly better win rate and stop-loss share. Both are net negative and the edge is outlier-driven, so the review adds some value but doesn't make the strategy profitable. That the review beats random while PICKs trail PASSes on median 24h suggests its value is in exit and entry timing, not in coin quality. I'd weight the control comparison over the PICK-vs-PASS stat, since the latter ignores our exits.
+- **Exit rules test (n = 78 vs 78):**
+  - Normal: -$217.95.
+  - Alt (sell 80% at 1.5×, ride the rest): -$349.85.
+  - Win rate and stop-loss share are identical, so the difference is all in the ladder. **Keep the normal ladder.**
+- **Entry signal, 5-min spike >20%:** yes n=13 vs no n=343. 1h down-40% is 69% vs 47%, and rug 85% vs 61%. It is directionally bad but n is below the 40 bar. No recommendation yet. Notes from prior weeks showed the same direction.
+
+## 5. Exits
+Actual average is 0.953× vs hold-24h 0.748× and hold-72h 0.532× (n = 143). The exit rules clearly beat simple holding, and this remains the strongest part of the system. The leakage is stop-losses (~45% of picks) and gap-down rugs that skip the stop, such as CI and PumpBull (about -$49 each).
+
+## 6. Go-live checklist
+| Check | Result | Detail |
+|---|---|---|
+| ≥ 30 closed paper picks | **Pass** | 143 |
+| Total paper P&L positive | **Fail** | -$334.14 |
+| Win rate ≥ 35% | **Pass** | 46% |
+| Profitable in 2 of last 3 weeks | **Fail** | -102 / -20 / -43 |
+| Claude picks beat passes (median 24h) | **Fail** | 0.01 vs 0.14 |
+
+Missing: a positive P&L trend, an early-rug / gap-down filter, and entry filters that reject coins that are dead at entry.
+
+## 7. Changes this week
+**No changes.** The survival-weight revert (1.25 → 1.0 on 11-23) has only 9 closed picks since, with 5 stop-losses (56%), against the roughly 20 needed for a verdict. Changing another weight now would confound it. Liquidity is the strongest separator, so I'd raise its weight next week if the revert is settled. Stop, trail and no-move settings stay untouched because exits are working.
+
+*Paper trading only — not financial advice.*
+
+```json
+{"changes": [], "notebook": "**Notebook (as of 2026-12-07; 143 closed, closed P&L -$334, win 46%; open SATINU +98 at 6.6x, SHRINCS flat)**\n\n**State:** Weekly P&L -102 / -20 / -43, so not improving; outlier-driven (KIMCHIBULL +103, SATINU open +98, QT +65, BTC +61, Memeball +57). Exits are the strongest part: actual 0.953x vs hold-24h 0.748x vs hold-72h 0.532x. Do NOT touch stop/trail/no-move. Leakage: stop-losses (~45%, ~-$22) and gap-down rugs (~-$48: PumpBull, CI, ANT, VICEDORD, LumiBot, ALIVE, DOPEUS, Pikachu, SW, SOLgiving). Several picks were already ~0.004-0.01x at 1h, so dead coins are being entered.\n\n**Weights:** momentum 0.75, holders 0.5 (floor), social 0.75 (since 10-19), survival reverted 1.25 -> 1.0 on 11-23. Since the revert: 9 closed, 5 stop-losses (56%), plus 2 open. Need ~20 picks for a verdict; confirm if stop share <40%, if >=45% weights aren't the driver and the problem is entry filters. No changes made 12-07 (avoid confounding).\n\n**Candidate next change:** liquidity weight 1.0 -> 1.15 (high-liq rug 48% vs 71%, median 24h 0.23 vs 0.00; strongest separator). Do it only once the survival verdict is in, or if it is clearly not the driver.\n\n**Scoring:** buckets flat above 70 (70-79 rug 61%, 80+ rug 63%). Holders inverted (rug 77% vs 44%), momentum inverted for rugs (68% vs 52%), liquidity works, survival mild. Buyer_breadth 86% at max, useless; thresholds need tightening (owner).\n\n**Claude Stage 3:** control (n=82 vs 83): Claude -$213 vs random -$439, win 46% vs 41%, stop 46% vs 49%. Better than random but both negative and edge is outlier-driven. Picks median 24h 0.01 vs passes 0.14 (go-live fails; rug 67% vs 57%). Alt exits (n=78): normal -$218 vs alt -$350; keep normal ladder.\n\n**Entry signal (5-min spike >20%):** yes n=13 vs no n=343 (below 40 bar). 1h down40 69% vs 47%, rug 85% vs 61%. Directionally bad every week; recommend owner enable as block/half-stake once n>=40, or sooner given consistency.\n\n**Safety watchlist (no action):** all rules with n>=20 protect (rug 56-96%). LP locked 80% rug/13% doubled, creator holds 84/16 (n=25) borderline: don't loosen. Mint/freeze/control (~0-12% rug, n<10) too small; honeypot n=1.\n\n**Data quirk:** many trailing-stop wins show ~0.003-0.01x at all checkpoints; checkpoint feed unreliable.\n\n**Ideas for owner to build:**\n1. Early-rug filter: first-hour sell-pressure/liquidity-drop check before entry; reject coins already <0.1x vs earlier price.\n2. Tighter buyer_breadth and liquidity thresholds.\n3. Smaller stake on thin-liquidity/spike coins (gap protection).\n4. Per-coin loss cap by liquidity depth.\n5. Fix checkpoint price source.\n6. Claude prompt: penalize coins down >40% from peak at entry; do not trust scores above ~85.\n\n**Next week:** survival revert verdict, liquidity weight bump, whether SATINU exits well, Claude vs random ex-outlier, spike signal n>=40, any green week."}
+```

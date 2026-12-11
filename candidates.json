@@ -1,0 +1,105 @@
+{
+ "slots_left_today": 5,
+ "candidates": [
+  {
+   "chain": "solana",
+   "token": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "symbol": "BITPE",
+   "name": "Bitcoin Pepe",
+   "score": 73.4,
+   "score_parts": {
+    "momentum": 14,
+    "holders": 20,
+    "liquidity": 5,
+    "buyer_breadth": 15,
+    "social": 11,
+    "survival": 10
+   },
+   "age_h": 6.9,
+   "liquidity_usd": 75569,
+   "mcap_usd": 1252085,
+   "price_usd": 0.001251,
+   "safety": {
+    "top10_pct": 7.0,
+    "creator_pct": 0.0,
+    "insider_pct": 0,
+    "linked_wallets": 0,
+    "lp_locked_pct": 100.0,
+    "holders": 5778,
+    "rugcheck_score": 1
+   },
+   "metrics": {
+    "turnover_1h": 0.74,
+    "buy_ratio_1h": 0.51,
+    "price_change": {
+     "m5": 1.287,
+     "m15": 3.889,
+     "m30": 2.688,
+     "h1": 25.077,
+     "h6": 203.508,
+     "h24": 359.981
+    },
+    "buyers_6h": 6397,
+    "liq_to_mcap": 0.06
+   },
+   "socials": {
+    "twitter": "https://x.com/thebitpe"
+   },
+   "websites": [
+    "https://thebitpe.space"
+   ],
+   "dexscreener": "https://dexscreener.com/solana/bmjsp7h1terxaipu2sakiew2t1nnrivhhyfsek3cz5ds",
+   "paid_boosts": 0
+  },
+  {
+   "chain": "solana",
+   "token": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+   "symbol": "LDR",
+   "name": "Lean Directory",
+   "score": 63.8,
+   "score_parts": {
+    "momentum": 5,
+    "holders": 16,
+    "liquidity": 15,
+    "buyer_breadth": 10,
+    "social": 11,
+    "survival": 6
+   },
+   "age_h": 43.0,
+   "liquidity_usd": 23584,
+   "mcap_usd": 112627,
+   "price_usd": 0.0001168,
+   "safety": {
+    "top10_pct": 20.2,
+    "creator_pct": 0.0,
+    "insider_pct": 0,
+    "linked_wallets": 10,
+    "lp_locked_pct": 100.0,
+    "holders": 3331,
+    "rugcheck_score": 1
+   },
+   "metrics": {
+    "turnover_1h": 0.18,
+    "buy_ratio_1h": 0.55,
+    "price_change": {
+     "m5": 0.0,
+     "m15": -3.918,
+     "m30": -6.514,
+     "h1": -7.089,
+     "h6": -27.445,
+     "h24": -13.927
+    },
+    "buyers_6h": 347,
+    "liq_to_mcap": 0.209
+   },
+   "socials": {
+    "twitter": "https://x.com/leandirectory"
+   },
+   "websites": [
+    "https://lean.directory/"
+   ],
+   "dexscreener": "https://dexscreener.com/solana/bwmg7qfcbclvmnj2b2uneubykkmby4gxazsn4qrwl7lj",
+   "paid_boosts": 0
+  }
+ ]
+}

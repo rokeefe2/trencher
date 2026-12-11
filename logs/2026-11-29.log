@@ -1,0 +1,52 @@
+02:16:25 CLOSE Memeball: trailing stop
+02:17:09 solana: 22 pools in window, 10 not seen in 24h
+02:18:45 GET failed https://api.rugcheck.xyz/v1/tokens/H5VKNsc1395UCy4BPR9zJVtAxyCxEB2qSXXZ6J95kmXH/report: HTTP Error 400: Bad Request
+02:20:52 base: 0 pools in window, 0 not seen in 24h
+02:20:52 scan done: 1 scored >= 60, 4 pick slots left, sending 1 to review
+10:47:00 CLOSE CEO: trailing stop
+10:47:00 CLOSE Memeball: trailing stop
+10:48:14 solana: 15 pools in window, 6 not seen in 24h
+10:49:46 GET failed https://api.rugcheck.xyz/v1/tokens/AgWf8zk1yJodszebyb4kbCA7vCz8sdAoiXETJyYJHvtN/report: HTTP Error 400: Bad Request
+10:52:12 base: 11 pools in window, 11 not seen in 24h
+10:52:22 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x0eae88fad3ebd25f9c0658ff343546a4cb81db27&chainID=8453: HTTP Error 404: Not Found
+10:52:33 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x044D5734c6420eC4fF3A439Ed5586830E4A3358d&chainID=8453: HTTP Error 404: Not Found
+10:52:44 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x04a73C0D83232dE9250DfC44185a21A86D090E37&chainID=8453: HTTP Error 404: Not Found
+10:52:54 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x1A9Bccd0da64D12e359f3b265698AF91867A5417&chainID=8453: HTTP Error 404: Not Found
+10:53:05 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x3Fb74dFE38ac51676D7d7E57D4cd17F31C61536b&chainID=8453: HTTP Error 404: Not Found
+10:53:16 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x41879C5961Ca931316bA9cA2c5BEF611f730458F&chainID=8453: HTTP Error 404: Not Found
+10:53:27 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x662a5a42e7020Eb895911ab04779210706b25Ea8&chainID=8453: HTTP Error 404: Not Found
+10:53:38 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x750b439D79490D4D2072cB440c44Cf43ddAE030B&chainID=8453: HTTP Error 404: Not Found
+10:53:49 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xA435d871c9cb9D2c201d577870acbF4b0998aEC6&chainID=8453: HTTP Error 404: Not Found
+10:54:00 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xA50580bD663517D70B2E1ECc78899A0Fe773323A&chainID=8453: HTTP Error 404: Not Found
+10:54:10 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xB60B0153f177B43214cF1Fa5b8811c3e8c23484B&chainID=8453: HTTP Error 404: Not Found
+10:54:11 scan done: 2 scored >= 60, 4 pick slots left, sending 2 to review
+16:57:19 solana: 17 pools in window, 12 not seen in 24h
+16:57:29 GET failed https://api.rugcheck.xyz/v1/tokens/FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump/report: HTTP Error 502: Bad Gateway
+16:57:40 GET failed https://api.rugcheck.xyz/v1/tokens/7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump/report: HTTP Error 502: Bad Gateway
+16:57:50 GET failed https://api.rugcheck.xyz/v1/tokens/569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump/report: HTTP Error 502: Bad Gateway
+16:58:01 GET failed https://api.rugcheck.xyz/v1/tokens/6dZ7ncKvoydtN3w7ZjtyqMPsgBZbtpf2ZBD6Jzv5dYaB/report: HTTP Error 502: Bad Gateway
+16:58:12 GET failed https://api.rugcheck.xyz/v1/tokens/GinhtxEPCDaP8KEjWPhZ5KVngA2sKPwYz6JsGfjQBiCo/report: HTTP Error 502: Bad Gateway
+16:58:23 GET failed https://api.rugcheck.xyz/v1/tokens/FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat/report: HTTP Error 502: Bad Gateway
+16:58:33 GET failed https://api.rugcheck.xyz/v1/tokens/4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ/report: HTTP Error 502: Bad Gateway
+16:58:44 GET failed https://api.rugcheck.xyz/v1/tokens/G1YxQ9oQgELW6WVG8UJczeKZ6uEMs9cFDriooejBW2fd/report: HTTP Error 502: Bad Gateway
+16:58:55 GET failed https://api.rugcheck.xyz/v1/tokens/BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump/report: HTTP Error 502: Bad Gateway
+16:59:06 GET failed https://api.rugcheck.xyz/v1/tokens/2fQ7TSYQ3HoRzQkyV5yVNQWLjARqtkH5fsqtfFNa6G6m/report: HTTP Error 502: Bad Gateway
+16:59:17 GET failed https://api.rugcheck.xyz/v1/tokens/4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump/report: HTTP Error 502: Bad Gateway
+16:59:27 GET failed https://api.rugcheck.xyz/v1/tokens/eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB/report: HTTP Error 502: Bad Gateway
+17:01:03 base: 15 pools in window, 15 not seen in 24h
+17:01:13 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x0Fd9aA3E26fF6518b1Dd347C6FE302046bB2E411&chainID=8453: HTTP Error 404: Not Found
+17:01:24 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x11ff1a873F52f0912BF70d927cBbD95944559f52&chainID=8453: HTTP Error 404: Not Found
+17:01:35 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x21a6dB22ce76B3D15523142Ad6C1c0f2852351c3&chainID=8453: HTTP Error 404: Not Found
+17:01:45 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x33151997f578637ebFfC56596e9Ada1a60FEC1ED&chainID=8453: HTTP Error 404: Not Found
+17:01:56 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x37d211eF6516a9cB7feaE6c713dd34DAd3139638&chainID=8453: HTTP Error 404: Not Found
+17:02:07 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x5A86327A4459CA3a0975fcd6F88D009B0bfd9b61&chainID=8453: HTTP Error 404: Not Found
+17:02:17 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x696fa928C6Be188d517a26F081DE91407402A827&chainID=8453: HTTP Error 404: Not Found
+17:02:28 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x6c0Bd8C2fd7f0bc0F8c344Fb02Bc10A463Dc3291&chainID=8453: HTTP Error 404: Not Found
+17:02:39 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x6Ec1bb189ECE3d9f00A6e9D7ceE10244f10ECa4b&chainID=8453: HTTP Error 404: Not Found
+17:02:49 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x7910bDb08792A702a520ddC243Cf62994049BD81&chainID=8453: HTTP Error 404: Not Found
+17:03:00 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xB1e9F95F97187c7121ef842e82AA2Ef6441D66c1&chainID=8453: HTTP Error 404: Not Found
+17:03:11 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xC7d132B155C9ae599BAef2285ddadd8853D1242C&chainID=8453: HTTP Error 404: Not Found
+17:03:21 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xcA37F87f0aE7656068d7Eca99389fbFf5B325668&chainID=8453: HTTP Error 404: Not Found
+17:03:32 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xCb062734900d334e165bE1f42ec7A60330D5e8ac&chainID=8453: HTTP Error 404: Not Found
+17:03:43 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xD12905e436D5286c9A9C19FEFDCd2A5c64bEC8a7&chainID=8453: HTTP Error 404: Not Found
+17:03:44 scan done: 0 scored >= 60, 5 pick slots left, sending 0 to review

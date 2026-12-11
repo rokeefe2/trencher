@@ -1,0 +1,59 @@
+01:11:42 CLOSE SAT: stop loss
+01:11:42 CLOSE WBTC: stop loss
+01:11:42 CLOSE WBTC: stop loss
+01:12:26 solana: 15 pools in window, 12 not seen in 24h
+01:14:52 base: 7 pools in window, 7 not seen in 24h
+01:15:02 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x495B7C43470340C1D0f16F9f6c468a09270A6777&chainID=8453: HTTP Error 404: Not Found
+01:15:13 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xB200000000000000000000196FA82dEF9f18F8e3&chainID=8453: HTTP Error 404: Not Found
+01:15:24 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xb20000000000000000000080B907f1e8790C52e7&chainID=8453: HTTP Error 404: Not Found
+01:15:35 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xCdaB99265cD568A8926Fa7337E580884D8168777&chainID=8453: HTTP Error 404: Not Found
+01:15:46 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xCf2D4441332fEfE2d0185a7eE8B85B29a20bB777&chainID=8453: HTTP Error 404: Not Found
+01:15:56 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xdF398dE536c2BCbFCaabf3873ED6C5412001c777&chainID=8453: HTTP Error 404: Not Found
+01:16:07 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xe2dE2452E820824d94e84ecF22c6E675c34bb777&chainID=8453: HTTP Error 404: Not Found
+01:16:08 scan done: 4 scored >= 60, 3 pick slots left, sending 4 to review
+01:16:33 PICK SATINU wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump @ 0.0006806
+01:16:33 CONTROL (random) BITCOINER CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH @ 0.0002738
+14:48:56 LADDER SATINU: sold 30% at level 1
+14:48:56 LADDER SATINU: sold 80% at level 1
+14:48:56 LADDER SATINU: sold 30% at level 2
+14:48:56 LADDER BITCOINER: sold 30% at level 1
+14:48:56 CLOSE BITCOINER: trailing stop
+14:48:56 LADDER SATINU: sold 20% at level 3
+14:49:40 solana: 13 pools in window, 9 not seen in 24h
+14:51:57 base: 28 pools in window, 28 not seen in 24h
+14:52:07 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x2a6d42eea6e026d033b4b1da7672738eba39e147&chainID=8453: HTTP Error 404: Not Found
+14:52:18 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x18238e9caA921C05f17A1fEE334B9f0774C0346E&chainID=8453: HTTP Error 404: Not Found
+14:52:29 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x1911ac90EDb3b704F8eF8C6cbBF3b734251a2777&chainID=8453: HTTP Error 404: Not Found
+14:52:39 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x1fa02E61951F9b7f1d82246de2CCe9958d1B2b53&chainID=8453: HTTP Error 404: Not Found
+14:52:50 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x22B362Ba67Be6dCa81687b31BCD1f16A80D68705&chainID=8453: HTTP Error 404: Not Found
+14:53:01 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x232AAe12da4484F92c6595E405619B7CA1bA4777&chainID=8453: HTTP Error 404: Not Found
+14:53:12 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x261c446C84Fc037Dcc8A6Aa1Ab7799d8A4506209&chainID=8453: HTTP Error 404: Not Found
+14:53:22 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x3485e2Fd06f07b85Cb2159C43cba82edBb28f777&chainID=8453: HTTP Error 404: Not Found
+14:53:33 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x3Ad450d89Fbe97016EEA671043Fc08b634C3E63f&chainID=8453: HTTP Error 404: Not Found
+14:53:44 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x3aD89C34Ea4410637391EdE6a577E400F64d0777&chainID=8453: HTTP Error 404: Not Found
+14:53:55 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x4886B317c9e00d7D8bd4C0cCdaCd284f6c54C5Fc&chainID=8453: HTTP Error 404: Not Found
+14:54:06 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x5A637E30cfB0E80304fda40a95A819df4879ccCC&chainID=8453: HTTP Error 404: Not Found
+14:54:16 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x60bb18a84e6619efa32CC9478CE4881ECd2938D8&chainID=8453: HTTP Error 404: Not Found
+14:54:27 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x7E284399DbF709cb80C3B2df9489F33AFBEc4Ae0&chainID=8453: HTTP Error 404: Not Found
+14:54:38 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x849EbFE9590B048e7cD188e7426ae699CaF5b777&chainID=8453: HTTP Error 404: Not Found
+14:54:49 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x9427DCb865803B616588b62d24c9FD4F0a364D25&chainID=8453: HTTP Error 404: Not Found
+14:54:59 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x98D4D479D690653cfD2b1E7700b8bFBe20Da05a9&chainID=8453: HTTP Error 404: Not Found
+14:55:10 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x98fBa7AdaCaC7C7cbb9E84fbBD14DB95d8029686&chainID=8453: HTTP Error 404: Not Found
+14:55:21 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0x9f5BbC5D2a88CD92e162B1C11964f19604a7C777&chainID=8453: HTTP Error 404: Not Found
+14:55:32 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xa6Be9098e03B99F61963874e92C23D6EF3F0038e&chainID=8453: HTTP Error 404: Not Found
+14:55:42 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xa8e4872723902E09570FdF5111Af468aBc6A4913&chainID=8453: HTTP Error 404: Not Found
+14:55:53 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xB2000000000000000000005d88f4B4346e86a542&chainID=8453: HTTP Error 404: Not Found
+14:56:04 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xb200000000000000000000632A063856Bfe5e265&chainID=8453: HTTP Error 404: Not Found
+14:56:15 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xB200000000000000000000B77C603e1d38DB9506&chainID=8453: HTTP Error 404: Not Found
+14:56:25 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xDF1A40D64De5d7d8AA562690f597bdD9A0814ae7&chainID=8453: HTTP Error 404: Not Found
+14:56:36 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xe09AfFc4518C27F3D7476DB8537156965a5177a0&chainID=8453: HTTP Error 404: Not Found
+14:56:47 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xfBdd48E51903DAFEe03b6bd4E6d73E174EA08777&chainID=8453: HTTP Error 404: Not Found
+14:56:58 GET failed https://api.honeypot.is/v2/IsHoneypot?address=0xfC144FCE56216aa6FfbB6115Bb0a50B5fDA06777&chainID=8453: HTTP Error 404: Not Found
+14:56:59 scan done: 1 scored >= 60, 3 pick slots left, sending 1 to review
+14:57:16 PICK SHRINCS BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T @ 8.465e-05
+14:57:16 CONTROL (random) SHRINCS BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T @ 8.465e-05
+20:02:08 tune: applied=[] pending=[] refused=[]
+23:56:54 CLOSE SATINU: trailing stop
+23:56:54 CLOSE SATINU: trailing stop
+23:57:38 solana: 14 pools in window, 11 not seen in 24h
+23:59:57 base: 3 pools in window, 3 not seen in 24h

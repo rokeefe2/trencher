@@ -1,0 +1,21 @@
+I'm passing on both candidates, so there are no PICKs.
+
+**BITPE (Bitcoin Pepe)** is a pass:
+- **Late entry:** the price is up 203% over 6h and 360% over 24h. A +25% 1h move on top of that looks like a late chase, not a steady climb.
+- **Weak buying:** the 1h buy ratio is 0.51, below the 0.55 bar.
+- **Thin liquidity:** liquidity is 6% of mcap, under the ~8% guideline, so it's easy to move.
+- **Copycat:** it's a Bitcoin/Pepe mashup with no distinct narrative. The scanner's own Bitcoin-themed picks (Bitcoin, WBTC, BITCAT) mostly hit stop-losses.
+- **Positives:** the 5,778 holders, 7% top-10 and 100% locked LP are good. They don't outweigh the late entry and weak buy ratio.
+
+**LDR (Lean Directory)** is a pass:
+- **Falling price:** it's down on every timeframe from 15m to 24h, including 1h (-7%) and 6h (-27%).
+- **Linked wallets:** it shows 10 linked wallets despite passing the filter.
+- **Low momentum:** turnover is 0.18 and there are only 347 buyers in 6h.
+- **Nothing pulling attention:** there's no visible narrative.
+- **Positive:** liquidity is a healthy 21% of mcap, but a cheap, bleeding coin isn't a calculated bet.
+
+The track record also argues for caution: 46% win rate but -$292 net across the logged picks, with many stop-loss losses on coins that had already run. Zero picks is the disciplined answer here.
+
+```json
+{"verdicts": [{"token": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump", "verdict": "PASS", "reason": "Already up 203% in 6h and 360% in 24h, so this is a late chase. Buy ratio is only 0.51, liquidity is 6% of mcap, and the Bitcoin-Pepe theme is a generic copycat."}, {"token": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump", "verdict": "PASS", "reason": "Price is falling on every timeframe (1h -7%, 6h -27%), with 10 linked wallets, weak turnover and only 347 buyers in 6h. No momentum or narrative to justify a bet."}]}
+```
